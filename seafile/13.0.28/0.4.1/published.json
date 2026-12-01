@@ -1,0 +1,23 @@
+{
+  "app": "seafile",
+  "appVersion": "13.0.28",
+  "packageVersion": "0.4.1",
+  "packageDigest": "sha256:e75ec25a1436576d4ef0cf65c2560059693638cf3b0febb7aa3c561b5d41de3c",
+  "publishedAt": "2026-12-01T17:35:12+01:00",
+  "publishedFrom": {
+    "commit": "377d19a4f18a57a538428252558d9f09a8006d37",
+    "repository": "https://github.com/rpuls/my-own-suite",
+    "url": "https://github.com/rpuls/my-own-suite/tree/377d19a4f18a57a538428252558d9f09a8006d37/apps/seafile"
+  },
+  "catalogEntry": {
+    "appVersion": "13.0.28",
+    "minimumMosVersion": "0.24.0",
+    "packageDigest": "sha256:e75ec25a1436576d4ef0cf65c2560059693638cf3b0febb7aa3c561b5d41de3c",
+    "packageVersion": "0.4.1",
+    "path": "apps/seafile",
+    "privacy": {
+      "posture": "private-by-default",
+      "status": "reviewed"
+    }
+  }
+}

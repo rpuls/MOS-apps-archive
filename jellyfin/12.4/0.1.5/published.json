@@ -1,0 +1,23 @@
+{
+  "app": "jellyfin",
+  "appVersion": "12.4",
+  "packageVersion": "0.1.5",
+  "packageDigest": "sha256:4196f419e742dc0281280646aa296904f1d795c3644453cce6f3003dc4387f4e",
+  "publishedAt": "2026-12-01T17:35:12+01:00",
+  "publishedFrom": {
+    "commit": "377d19a4f18a57a538428252558d9f09a8006d37",
+    "repository": "https://github.com/rpuls/my-own-suite",
+    "url": "https://github.com/rpuls/my-own-suite/tree/377d19a4f18a57a538428252558d9f09a8006d37/apps/jellyfin"
+  },
+  "catalogEntry": {
+    "appVersion": "12.4",
+    "minimumMosVersion": "0.24.0",
+    "packageDigest": "sha256:4196f419e742dc0281280646aa296904f1d795c3644453cce6f3003dc4387f4e",
+    "packageVersion": "0.1.5",
+    "path": "apps/jellyfin",
+    "privacy": {
+      "posture": "external-dependency",
+      "status": "reviewed"
+    }
+  }
+}

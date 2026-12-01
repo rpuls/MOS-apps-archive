@@ -1,0 +1,23 @@
+{
+  "app": "onlyoffice",
+  "appVersion": "9.3.1",
+  "packageVersion": "0.2.9",
+  "packageDigest": "sha256:5a5f32f915fddbf02ed6ee3596fb2b655b6cf90f3c10f2c16b98f2d2323eec3e",
+  "publishedAt": "2026-12-01T17:35:12+01:00",
+  "publishedFrom": {
+    "commit": "377d19a4f18a57a538428252558d9f09a8006d37",
+    "repository": "https://github.com/rpuls/my-own-suite",
+    "url": "https://github.com/rpuls/my-own-suite/tree/377d19a4f18a57a538428252558d9f09a8006d37/apps/onlyoffice"
+  },
+  "catalogEntry": {
+    "appVersion": "9.3.1",
+    "minimumMosVersion": "0.24.0",
+    "packageDigest": "sha256:5a5f32f915fddbf02ed6ee3596fb2b655b6cf90f3c10f2c16b98f2d2323eec3e",
+    "packageVersion": "0.2.9",
+    "path": "apps/onlyoffice",
+    "privacy": {
+      "posture": "privacy-configured",
+      "status": "reviewed"
+    }
+  }
+}

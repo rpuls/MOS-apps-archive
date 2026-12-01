@@ -1,0 +1,23 @@
+{
+  "app": "navidrome",
+  "appVersion": "0.64.2",
+  "packageVersion": "0.1.1",
+  "packageDigest": "sha256:b5c1eaf3f7b6e94883393273d3bef535c9a1a37a960bec49e9a11a4bf9ddd30d",
+  "publishedAt": "2026-12-01T17:35:12+01:00",
+  "publishedFrom": {
+    "commit": "377d19a4f18a57a538428252558d9f09a8006d37",
+    "repository": "https://github.com/rpuls/my-own-suite",
+    "url": "https://github.com/rpuls/my-own-suite/tree/377d19a4f18a57a538428252558d9f09a8006d37/apps/navidrome"
+  },
+  "catalogEntry": {
+    "appVersion": "0.64.2",
+    "minimumMosVersion": "0.24.0",
+    "packageDigest": "sha256:b5c1eaf3f7b6e94883393273d3bef535c9a1a37a960bec49e9a11a4bf9ddd30d",
+    "packageVersion": "0.1.1",
+    "path": "apps/navidrome",
+    "privacy": {
+      "posture": "external-dependency",
+      "status": "reviewed"
+    }
+  }
+}

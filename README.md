@@ -27,13 +27,14 @@ Drills are run by Norn, MOS's update bot, on the change behind each app update b
 
 | App | Latest app version | Package | Published |
 | --- | --- | --- | --- |
-| [actual-budget](actual-budget/) | 26.8.1 | 0.2.2 | 2026-10-28 |
-| [immich](immich/) | 3.2.4 | 0.9.0 | 2026-10-28 |
-| [jellyfin](jellyfin/) | 12.3 | 0.1.2 | 2026-10-28 |
-| [navidrome](navidrome/) | 0.64.2 | 0.1.0 | 2026-10-28 |
-| [onlyoffice](onlyoffice/) | 9.3.1 | 0.2.6 | 2026-10-16 |
-| [paperless-ngx](paperless-ngx/) | 3.3.4 | 0.3.7 | 2026-10-28 |
-| [radicale](radicale/) | 3.8.3 | 0.5.5 | 2026-10-28 |
-| [seafile](seafile/) | 13.0.28 | 0.3.3 | 2026-10-16 |
-| [stirling-pdf](stirling-pdf/) | 2.10.0 | 0.2.7 | 2026-10-16 |
-| [vaultwarden](vaultwarden/) | 1.37.4 | 0.4.2 | 2026-10-16 |
+| [actual-budget](actual-budget/) | 26.11.0 | 0.2.3 | 2026-12-01 |
+| [immich](immich/) | 3.4.1 | 0.9.3 | 2026-12-01 |
+| [jellyfin](jellyfin/) | 12.4 | 0.1.5 | 2026-12-01 |
+| [memos](memos/) | 26.11.0 | 0.2.2 | 2026-12-01 |
+| [navidrome](navidrome/) | 0.64.2 | 0.1.1 | 2026-12-01 |
+| [onlyoffice](onlyoffice/) | 9.3.1 | 0.2.9 | 2026-12-01 |
+| [paperless-ngx](paperless-ngx/) | 3.5.1 | 0.4.5 | 2026-12-01 |
+| [radicale](radicale/) | 3.9.2 | 0.6.2 | 2026-12-01 |
+| [seafile](seafile/) | 13.0.28 | 0.4.1 | 2026-12-01 |
+| [stirling-pdf](stirling-pdf/) | 2.10.0 | 0.2.9 | 2026-12-01 |
+| [vaultwarden](vaultwarden/) | 1.37.5 | 0.4.3 | 2026-12-01 |

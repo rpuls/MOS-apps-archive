@@ -1,0 +1,23 @@
+{
+  "app": "actual-budget",
+  "appVersion": "26.11.0",
+  "packageVersion": "0.2.3",
+  "packageDigest": "sha256:c2875a79cbbeae66b2a934fd68863e8d04dda5eb479474719e5e265d72e98719",
+  "publishedAt": "2026-12-01T17:35:12+01:00",
+  "publishedFrom": {
+    "commit": "377d19a4f18a57a538428252558d9f09a8006d37",
+    "repository": "https://github.com/rpuls/my-own-suite",
+    "url": "https://github.com/rpuls/my-own-suite/tree/377d19a4f18a57a538428252558d9f09a8006d37/apps/actual-budget"
+  },
+  "catalogEntry": {
+    "appVersion": "26.11.0",
+    "minimumMosVersion": "0.24.0",
+    "packageDigest": "sha256:c2875a79cbbeae66b2a934fd68863e8d04dda5eb479474719e5e265d72e98719",
+    "packageVersion": "0.2.3",
+    "path": "apps/actual-budget",
+    "privacy": {
+      "posture": "privacy-configured",
+      "status": "reviewed"
+    }
+  }
+}

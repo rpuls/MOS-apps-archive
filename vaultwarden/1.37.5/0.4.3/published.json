@@ -1,0 +1,23 @@
+{
+  "app": "vaultwarden",
+  "appVersion": "1.37.5",
+  "packageVersion": "0.4.3",
+  "packageDigest": "sha256:158d60bc6044fdd6965c509d5007259cd157ad035c59cb9d7ae5cc08b942c654",
+  "publishedAt": "2026-12-01T17:35:12+01:00",
+  "publishedFrom": {
+    "commit": "377d19a4f18a57a538428252558d9f09a8006d37",
+    "repository": "https://github.com/rpuls/my-own-suite",
+    "url": "https://github.com/rpuls/my-own-suite/tree/377d19a4f18a57a538428252558d9f09a8006d37/apps/vaultwarden"
+  },
+  "catalogEntry": {
+    "appVersion": "1.37.5",
+    "minimumMosVersion": "0.21.0",
+    "packageDigest": "sha256:158d60bc6044fdd6965c509d5007259cd157ad035c59cb9d7ae5cc08b942c654",
+    "packageVersion": "0.4.3",
+    "path": "apps/vaultwarden",
+    "privacy": {
+      "posture": "owner-disableable",
+      "status": "reviewed"
+    }
+  }
+}
