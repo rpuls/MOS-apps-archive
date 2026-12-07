@@ -1,0 +1,106 @@
+{
+  "attachments": [],
+  "durationMs": 163407,
+  "error": null,
+  "status": "passed",
+  "steps": [
+    {
+      "checks": [],
+      "durationMs": 6147,
+      "error": null,
+      "status": "passed",
+      "title": "reset"
+    },
+    {
+      "checks": [],
+      "durationMs": 3488,
+      "error": null,
+      "status": "passed",
+      "title": "owner"
+    },
+    {
+      "checks": [],
+      "durationMs": 21516,
+      "error": null,
+      "status": "passed",
+      "title": "install:radicale"
+    },
+    {
+      "checks": [
+        "✓ sign in",
+        "✓ create a calendar and an address book in the web UI",
+        "✓ put an event over CalDAV and a contact over CardDAV"
+      ],
+      "durationMs": 11445,
+      "error": null,
+      "status": "passed",
+      "title": "app:radicale"
+    },
+    {
+      "checks": [],
+      "durationMs": 43296,
+      "error": null,
+      "status": "passed",
+      "title": "platform-update:wait"
+    },
+    {
+      "checks": [],
+      "durationMs": 22322,
+      "error": null,
+      "status": "passed",
+      "title": "update:radicale"
+    },
+    {
+      "checks": [
+        "✓ sign in",
+        "✓ read the event and the contact back"
+      ],
+      "durationMs": 7326,
+      "error": null,
+      "status": "passed",
+      "title": "verify:radicale"
+    },
+    {
+      "checks": [],
+      "durationMs": 32796,
+      "error": null,
+      "status": "passed",
+      "title": "dns01"
+    },
+    {
+      "checks": [
+        "✓ connect a scripted assistant with See and do",
+        "✓ the assistant is offered exactly those tools",
+        "✓ tools ai-tools.json never offers are refused before they reach the app",
+        "✓ see the calendars, the journey's event and its contact",
+        "✓ add an event, then move and rename it",
+        "✓ a repeating event is left alone"
+      ],
+      "durationMs": 7010,
+      "error": null,
+      "status": "passed",
+      "title": "ai:radicale"
+    },
+    {
+      "checks": [],
+      "durationMs": 774,
+      "error": null,
+      "status": "passed",
+      "title": "routes"
+    },
+    {
+      "checks": [],
+      "durationMs": 1873,
+      "error": null,
+      "status": "passed",
+      "title": "compare"
+    },
+    {
+      "checks": [],
+      "durationMs": 29,
+      "error": null,
+      "status": "passed",
+      "title": "network"
+    }
+  ]
+}
