@@ -1,0 +1,49 @@
+{
+  "app": "immich",
+  "candidate": "b9a4dc1d9ba03c17cac381de4bb50980f3e9f64e",
+  "pullRequest": {
+    "number": 388,
+    "url": "https://github.com/rpuls/my-own-suite/pull/388"
+  },
+  "ranAt": "2026-12-16T20:20:42.412Z",
+  "runs": [
+    {
+      "failedStep": null,
+      "path": "@update immich",
+      "status": "passed",
+      "steps": [
+        "✓ reset",
+        "✓ owner",
+        "✓ drive",
+        "✓ install:immich",
+        "✓ app:immich",
+        "✓ platform-update:wait",
+        "✓ update:immich",
+        "✓ verify:immich",
+        "✓ routes",
+        "✓ compare",
+        "✓ network"
+      ]
+    },
+    {
+      "failedStep": "suite-sign-in:immich",
+      "path": "@app-dr immich",
+      "status": "failed",
+      "steps": [
+        "✓ reset",
+        "✓ owner",
+        "✓ drive",
+        "✓ install:immich",
+        "✓ app:immich",
+        "✓ backup:bucket",
+        "✓ reset",
+        "✓ owner",
+        "✓ restore:bucket",
+        "✓ verify:immich",
+        "✗ suite-sign-in:immich"
+      ]
+    }
+  ],
+  "status": "failed",
+  "summary": "`@update immich` passed, `@app-dr immich` failed at `suite-sign-in:immich`"
+}

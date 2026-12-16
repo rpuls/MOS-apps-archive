@@ -1,0 +1,99 @@
+{
+  "platform": {
+    "updatedFrom": "bf04213dd1aed276a0c69d45d39bee6975ecbc30",
+    "updatedTo": "b9a4dc1d9ba03c17cac381de4bb50980f3e9f64e"
+  },
+  "attachments": [],
+  "durationMs": 463154,
+  "error": null,
+  "status": "passed",
+  "steps": [
+    {
+      "checks": [],
+      "durationMs": 6145,
+      "error": null,
+      "status": "passed",
+      "title": "reset"
+    },
+    {
+      "checks": [],
+      "durationMs": 3647,
+      "error": null,
+      "status": "passed",
+      "title": "owner"
+    },
+    {
+      "checks": [],
+      "durationMs": 1931,
+      "error": null,
+      "status": "passed",
+      "title": "drive"
+    },
+    {
+      "checks": [],
+      "durationMs": 178091,
+      "error": null,
+      "status": "passed",
+      "title": "install:immich"
+    },
+    {
+      "checks": [
+        "✓ sign in as the administrator MOS created",
+        "✓ upload photos",
+        "✓ its background jobs make previews",
+        "✓ put them in an album",
+        "✓ copy a photo onto the drive and plug it back in"
+      ],
+      "durationMs": 81083,
+      "error": null,
+      "status": "passed",
+      "title": "app:immich"
+    },
+    {
+      "checks": [],
+      "durationMs": 49587,
+      "error": null,
+      "status": "passed",
+      "title": "platform-update:wait"
+    },
+    {
+      "checks": [],
+      "durationMs": 124688,
+      "error": null,
+      "status": "passed",
+      "title": "update:immich"
+    },
+    {
+      "checks": [
+        "✓ sign in",
+        "✓ the photos, their files and the album are still there",
+        "✓ the photo on the drive is still there"
+      ],
+      "durationMs": 8866,
+      "error": null,
+      "status": "passed",
+      "title": "verify:immich"
+    },
+    {
+      "checks": [],
+      "durationMs": 967,
+      "error": null,
+      "status": "passed",
+      "title": "routes"
+    },
+    {
+      "checks": [],
+      "durationMs": 2458,
+      "error": null,
+      "status": "passed",
+      "title": "compare"
+    },
+    {
+      "checks": [],
+      "durationMs": 80,
+      "error": null,
+      "status": "passed",
+      "title": "network"
+    }
+  ]
+}

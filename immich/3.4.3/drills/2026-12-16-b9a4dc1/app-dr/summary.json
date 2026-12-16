@@ -1,0 +1,134 @@
+{
+  "attachments": [
+    {
+      "name": "screenshot",
+      "path": "test/e2e/results/20261216-194925-app-dr-immich/playwright/path--app-dr-immich/test-failed-1.png"
+    },
+    {
+      "name": "video",
+      "path": "test/e2e/results/20261216-194925-app-dr-immich/playwright/path--app-dr-immich/video.webm"
+    },
+    {
+      "name": "screenshot",
+      "path": "test/e2e/results/20261216-194925-app-dr-immich/playwright/path--app-dr-immich/test-failed-2.png"
+    },
+    {
+      "name": "screenshot",
+      "path": "test/e2e/results/20261216-194925-app-dr-immich/playwright/path--app-dr-immich/test-failed-3.png"
+    },
+    {
+      "name": "screenshot",
+      "path": "test/e2e/results/20261216-194925-app-dr-immich/playwright/path--app-dr-immich/test-failed-4.png"
+    },
+    {
+      "name": "screenshot",
+      "path": "test/e2e/results/20261216-194925-app-dr-immich/playwright/path--app-dr-immich/test-failed-5.png"
+    },
+    {
+      "name": "screenshot",
+      "path": "test/e2e/results/20261216-194925-app-dr-immich/playwright/path--app-dr-immich/test-failed-6.png"
+    },
+    {
+      "name": "error-context",
+      "path": "test/e2e/results/20261216-194925-app-dr-immich/playwright/path--app-dr-immich/error-context.md"
+    },
+    {
+      "name": "trace",
+      "path": "test/e2e/results/20261216-194925-app-dr-immich/playwright/path--app-dr-immich/trace.zip"
+    }
+  ],
+  "durationMs": 1836577,
+  "error": "Error: the app should send the browser to My Own Suite to sign in\nexpect(page).toHaveURL(expected) failed\nExpected: predicate to succeed\nReceived: \"http://immich.mos.lab/auth/login\"\nTimeout:  60000ms\nApp page 1: http://immich.mos.lab/photos\n  snapshot: test/e2e/results/20261216-194925-app-dr-immich/failures/11-immich-page-1.yaml\nApp page 2: http://immich.mos.lab/auth/login\n  snapshot: test/e2e/results/20261216-194925-app-dr-immich/failures/11-immich-page-2.yaml",
+  "status": "failed",
+  "steps": [
+    {
+      "checks": [],
+      "durationMs": 6120,
+      "error": null,
+      "status": "passed",
+      "title": "reset"
+    },
+    {
+      "checks": [],
+      "durationMs": 3583,
+      "error": null,
+      "status": "passed",
+      "title": "owner"
+    },
+    {
+      "checks": [],
+      "durationMs": 1783,
+      "error": null,
+      "status": "passed",
+      "title": "drive"
+    },
+    {
+      "checks": [],
+      "durationMs": 71358,
+      "error": null,
+      "status": "passed",
+      "title": "install:immich"
+    },
+    {
+      "checks": [
+        "✓ sign in as the administrator MOS created",
+        "✓ upload photos",
+        "✓ its background jobs make previews",
+        "✓ put them in an album",
+        "✓ copy a photo onto the drive and plug it back in"
+      ],
+      "durationMs": 66851,
+      "error": null,
+      "status": "passed",
+      "title": "app:immich"
+    },
+    {
+      "checks": [],
+      "durationMs": 96755,
+      "error": null,
+      "status": "passed",
+      "title": "backup:bucket"
+    },
+    {
+      "checks": [],
+      "durationMs": 9163,
+      "error": null,
+      "status": "passed",
+      "title": "reset"
+    },
+    {
+      "checks": [],
+      "durationMs": 3606,
+      "error": null,
+      "status": "passed",
+      "title": "owner"
+    },
+    {
+      "checks": [],
+      "durationMs": 1476311,
+      "error": null,
+      "status": "passed",
+      "title": "restore:bucket"
+    },
+    {
+      "checks": [
+        "✓ sign in",
+        "✓ the photos, their files and the album are still there",
+        "✓ the photo on the drive is still there"
+      ],
+      "durationMs": 20050,
+      "error": null,
+      "status": "passed",
+      "title": "verify:immich"
+    },
+    {
+      "checks": [
+        "✗ sign in with My Own Suite"
+      ],
+      "durationMs": 66145,
+      "error": "Error: the app should send the browser to My Own Suite to sign in\nexpect(page).toHaveURL(expected) failed\nExpected: predicate to succeed\nReceived: \"http://immich.mos.lab/auth/login\"\nTimeout:  60000ms\nApp page 1: http://immich.mos.lab/photos\n  snapshot: test/e2e/results/20261216-194925-app-dr-immich/failures/11-immich-page-1.yaml\nApp page 2: http://immich.mos.lab/auth/login\n  snapshot: test/e2e/results/20261216-194925-app-dr-immich/failures/11-immich-page-2.yaml",
+      "status": "failed",
+      "title": "suite-sign-in:immich"
+    }
+  ]
+}
