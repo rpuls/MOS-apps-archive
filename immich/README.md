@@ -4,6 +4,7 @@
 
 | App version | Package | Published | Privacy posture | Suite commit |
 | --- | --- | --- | --- | --- |
+| 3.4.3 | [0.10.2](3.4.3/0.10.2/) | 2026-12-30 | external-dependency | [1a414cf](https://github.com/rpuls/my-own-suite/tree/1a414cf16c8636830cef52ec4992341ccaa89cb9/apps/immich) |
 | 3.4.1 | [0.9.3](3.4.1/0.9.3/) | 2026-12-01 | external-dependency | [377d19a](https://github.com/rpuls/my-own-suite/tree/377d19a4f18a57a538428252558d9f09a8006d37/apps/immich) |
 | 3.2.4 | [0.9.0](3.2.4/0.9.0/) | 2026-10-28 | external-dependency | [5fe66df](https://github.com/rpuls/my-own-suite/tree/5fe66df5479acfe9da640cf308304c75d49b8c87/apps/immich) |
 | 3.2.4 | [0.8.3](3.2.4/0.8.3/) | 2026-10-16 | external-dependency | [4f02c12](https://github.com/rpuls/my-own-suite/tree/4f02c1229c9d061741347fccec797222f783096c/apps/immich) |

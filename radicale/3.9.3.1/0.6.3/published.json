@@ -1,0 +1,23 @@
+{
+  "app": "radicale",
+  "appVersion": "3.9.3.1",
+  "packageVersion": "0.6.3",
+  "packageDigest": "sha256:6139e11e46c4486a1f7c5f4955b145e690690972e96fac59761c3db822513ccd",
+  "publishedAt": "2026-12-30T22:41:06+01:00",
+  "publishedFrom": {
+    "commit": "1a414cf16c8636830cef52ec4992341ccaa89cb9",
+    "repository": "https://github.com/rpuls/my-own-suite",
+    "url": "https://github.com/rpuls/my-own-suite/tree/1a414cf16c8636830cef52ec4992341ccaa89cb9/apps/radicale"
+  },
+  "catalogEntry": {
+    "appVersion": "3.9.3.1",
+    "minimumMosVersion": "0.24.0",
+    "packageDigest": "sha256:6139e11e46c4486a1f7c5f4955b145e690690972e96fac59761c3db822513ccd",
+    "packageVersion": "0.6.3",
+    "path": "apps/radicale",
+    "privacy": {
+      "posture": "private-by-default",
+      "status": "reviewed"
+    }
+  }
+}

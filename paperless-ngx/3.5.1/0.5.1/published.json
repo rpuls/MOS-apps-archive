@@ -1,0 +1,23 @@
+{
+  "app": "paperless-ngx",
+  "appVersion": "3.5.1",
+  "packageVersion": "0.5.1",
+  "packageDigest": "sha256:e2b010c077fe7c281648281096bb6ea24449057fbbe95af18acd357858a8c690",
+  "publishedAt": "2026-12-30T22:41:06+01:00",
+  "publishedFrom": {
+    "commit": "1a414cf16c8636830cef52ec4992341ccaa89cb9",
+    "repository": "https://github.com/rpuls/my-own-suite",
+    "url": "https://github.com/rpuls/my-own-suite/tree/1a414cf16c8636830cef52ec4992341ccaa89cb9/apps/paperless-ngx"
+  },
+  "catalogEntry": {
+    "appVersion": "3.5.1",
+    "minimumMosVersion": "0.25.0",
+    "packageDigest": "sha256:e2b010c077fe7c281648281096bb6ea24449057fbbe95af18acd357858a8c690",
+    "packageVersion": "0.5.1",
+    "path": "apps/paperless-ngx",
+    "privacy": {
+      "posture": "private-by-default",
+      "status": "reviewed"
+    }
+  }
+}

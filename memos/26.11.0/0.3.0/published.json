@@ -1,0 +1,23 @@
+{
+  "app": "memos",
+  "appVersion": "26.11.0",
+  "packageVersion": "0.3.0",
+  "packageDigest": "sha256:1a6eafd213ae3fe8c79c0288fd7224280ec8de28e2dca1104719e6b4c3e079c0",
+  "publishedAt": "2026-12-30T22:41:06+01:00",
+  "publishedFrom": {
+    "commit": "1a414cf16c8636830cef52ec4992341ccaa89cb9",
+    "repository": "https://github.com/rpuls/my-own-suite",
+    "url": "https://github.com/rpuls/my-own-suite/tree/1a414cf16c8636830cef52ec4992341ccaa89cb9/apps/memos"
+  },
+  "catalogEntry": {
+    "appVersion": "26.11.0",
+    "minimumMosVersion": "0.25.0",
+    "packageDigest": "sha256:1a6eafd213ae3fe8c79c0288fd7224280ec8de28e2dca1104719e6b4c3e079c0",
+    "packageVersion": "0.3.0",
+    "path": "apps/memos",
+    "privacy": {
+      "posture": "external-dependency",
+      "status": "reviewed"
+    }
+  }
+}

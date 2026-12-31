@@ -1,0 +1,23 @@
+{
+  "app": "immich",
+  "appVersion": "3.4.3",
+  "packageVersion": "0.10.2",
+  "packageDigest": "sha256:055cb004e5f3192541c6661109a8c61d66b74c5d91b36551f6fc895388a5de11",
+  "publishedAt": "2026-12-30T22:41:06+01:00",
+  "publishedFrom": {
+    "commit": "1a414cf16c8636830cef52ec4992341ccaa89cb9",
+    "repository": "https://github.com/rpuls/my-own-suite",
+    "url": "https://github.com/rpuls/my-own-suite/tree/1a414cf16c8636830cef52ec4992341ccaa89cb9/apps/immich"
+  },
+  "catalogEntry": {
+    "appVersion": "3.4.3",
+    "minimumMosVersion": "0.25.0",
+    "packageDigest": "sha256:055cb004e5f3192541c6661109a8c61d66b74c5d91b36551f6fc895388a5de11",
+    "packageVersion": "0.10.2",
+    "path": "apps/immich",
+    "privacy": {
+      "posture": "external-dependency",
+      "status": "reviewed"
+    }
+  }
+}

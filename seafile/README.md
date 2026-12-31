@@ -4,6 +4,7 @@
 
 | App version | Package | Published | Privacy posture | Suite commit |
 | --- | --- | --- | --- | --- |
+| 13.0.28 | [0.5.2](13.0.28/0.5.2/) | 2026-12-30 | private-by-default | [1a414cf](https://github.com/rpuls/my-own-suite/tree/1a414cf16c8636830cef52ec4992341ccaa89cb9/apps/seafile) |
 | 13.0.28 | [0.4.1](13.0.28/0.4.1/) | 2026-12-01 | private-by-default | [377d19a](https://github.com/rpuls/my-own-suite/tree/377d19a4f18a57a538428252558d9f09a8006d37/apps/seafile) |
 | 13.0.28 | [0.3.3](13.0.28/0.3.3/) | 2026-10-16 | private-by-default | [4f02c12](https://github.com/rpuls/my-own-suite/tree/4f02c1229c9d061741347fccec797222f783096c/apps/seafile) |
 | 13.0.21 | [0.3.1](13.0.21/0.3.1/) | 2026-09-16 | private-by-default | [5b2c4a2](https://github.com/rpuls/my-own-suite/tree/5b2c4a2fa650a594c8481af0b7dcaca716643483/apps/seafile) |

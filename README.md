@@ -28,13 +28,13 @@ Drills are run by Norn, MOS's update bot, on the change behind each app update b
 | App | Latest app version | Package | Published |
 | --- | --- | --- | --- |
 | [actual-budget](actual-budget/) | 26.11.0 | 0.2.3 | 2026-12-01 |
-| [immich](immich/) | 3.4.1 | 0.9.3 | 2026-12-01 |
+| [immich](immich/) | 3.4.3 | 0.10.2 | 2026-12-30 |
 | [jellyfin](jellyfin/) | 12.4 | 0.1.5 | 2026-12-01 |
-| [memos](memos/) | 26.11.0 | 0.2.2 | 2026-12-01 |
+| [memos](memos/) | 26.11.0 | 0.3.0 | 2026-12-30 |
 | [navidrome](navidrome/) | 0.64.2 | 0.1.1 | 2026-12-01 |
 | [onlyoffice](onlyoffice/) | 9.3.1 | 0.2.9 | 2026-12-01 |
-| [paperless-ngx](paperless-ngx/) | 3.5.1 | 0.4.5 | 2026-12-01 |
-| [radicale](radicale/) | 3.9.2 | 0.6.2 | 2026-12-01 |
-| [seafile](seafile/) | 13.0.28 | 0.4.1 | 2026-12-01 |
+| [paperless-ngx](paperless-ngx/) | 3.5.1 | 0.5.1 | 2026-12-30 |
+| [radicale](radicale/) | 3.9.3.1 | 0.6.3 | 2026-12-30 |
+| [seafile](seafile/) | 13.0.28 | 0.5.2 | 2026-12-30 |
 | [stirling-pdf](stirling-pdf/) | 2.10.0 | 0.2.9 | 2026-12-01 |
 | [vaultwarden](vaultwarden/) | 1.37.5 | 0.4.3 | 2026-12-01 |
